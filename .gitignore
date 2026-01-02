@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# 仮想環境
+fastapi/
+venv/
+env/
+ENV/
+.venv/
+
+# データベース
+*.db
+database.db
+
+# テスト/カバレッジ
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+*.cover
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# 環境変数
+.env
+.env.local
+.env.*.local
+
+# ログ
+*.log
+
+# Alembic
+# alembic/versions/ 配下のマイグレーションファイルはコミットする
